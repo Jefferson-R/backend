@@ -1,0 +1,4 @@
+abre tu terminal  o open git bash here:
+	python -m venv venv
+para activar entorno virtual venv:
+	source venv/Scripts/activate
